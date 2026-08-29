@@ -1,12 +1,13 @@
 /* Haushalts-Challenge – Service Worker (cache-first, offline-fähig) */
-var CACHE = "haushalts-challenge-v3";
+var CACHE = "haushalts-challenge-v4";
 var FILES = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
   "./icon-192.png",
   "./icon-512.png",
-  "./icon-maskable.png"
+  "./icon-maskable.png",
+  "./apple-touch-icon.png"
 ];
 
 self.addEventListener("install", function (e) {
