@@ -1,5 +1,5 @@
 /* Haushalts-Challenge – Service Worker (cache-first, offline-fähig) */
-var CACHE = "haushalts-challenge-v4";
+var CACHE = "haushalts-challenge-v5";
 var FILES = [
   "./",
   "./index.html",
